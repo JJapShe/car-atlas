@@ -4375,5 +4375,447 @@ export const vehicles = [
       "label": "호주 도로에서 여러 트레일러를 연결한 실물 예시",
       "change": "vehicle"
     }
+  },
+  {
+    "id": "hyundai-avante",
+    "name": "아반떼",
+    "englishName": "Avante",
+    "brand": "현대",
+    "body": "sedan",
+    "aliases": [
+      "엘란트라",
+      "Elantra",
+      "CN8"
+    ],
+    "cardCue": "앞에서 H를 닮은 선을 찾아봐요.",
+    "summary": "낮고 길게 뻗은 세단이에요.",
+    "cues": [
+      "앞에서 보면 가로선 양끝이 꺾여 있어요.",
+      "뒤쪽에는 짐칸을 덮는 낮은 뚜껑이 있어요."
+    ],
+    "appearance": {
+      "label": "디 올 뉴 아반떼 CN8 · 2026 8세대 풀체인지",
+      "change": "fullchange"
+    },
+    "sourceUrl": "https://www.hyundai.com/kr/ko/e/vehicles/the-all-new-avante/intro",
+    "tile": "#e9e8ed",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "hyundai-tucson",
+    "name": "투싼",
+    "englishName": "Tucson",
+    "brand": "현대",
+    "body": "suv",
+    "aliases": [
+      "투산",
+      "NX5"
+    ],
+    "cardCue": "각진 바퀴 둘레를 찾아봐요.",
+    "summary": "앞뒤가 반듯하고 키가 큰 SUV예요.",
+    "cues": [
+      "앞쪽에는 가로로 뻗은 선이 겹쳐 있어요.",
+      "뒷유리 양옆의 긴 세로등을 찾아봐요."
+    ],
+    "appearance": {
+      "label": "디 올 뉴 투싼 NX5 · 2026 5세대 풀체인지",
+      "change": "fullchange"
+    },
+    "sourceUrl": "https://www.hyundai.com/kr/ko/e/vehicles/the-all-new-tucson/intro",
+    "tile": "#e9e6db",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "hyundai-grandeur",
+    "name": "그랜저",
+    "englishName": "Grandeur",
+    "brand": "현대",
+    "body": "sedan",
+    "aliases": [
+      "그렌저",
+      "GN7"
+    ],
+    "cardCue": "앞쪽을 가로지르는 가는 불빛을 찾아봐요.",
+    "summary": "차체가 길고 앞모습이 넓은 세단이에요.",
+    "cues": [
+      "앞쪽에서 길게 이어지는 불빛을 찾아봐요.",
+      "앞 범퍼에는 작은 칸이 모인 큰 그릴이 있어요."
+    ],
+    "appearance": {
+      "label": "더 뉴 그랜저 GN7 · 2026 부분변경",
+      "change": "facelift"
+    },
+    "sourceUrl": "https://www.hyundai.com/kr/ko/e/vehicles/the-new-grandeur/intro",
+    "tile": "#e8e7e7",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "kia-seltos",
+    "name": "셀토스",
+    "englishName": "Seltos",
+    "brand": "기아",
+    "body": "suv",
+    "aliases": [
+      "셀토쓰",
+      "SP3"
+    ],
+    "cardCue": "앞쪽 양 끝의 세로 불빛을 찾아봐요.",
+    "summary": "키가 높고 뒤쪽이 반듯한 작은 SUV예요.",
+    "cues": [
+      "앞등이 큰 그릴의 양쪽에 세로로 서 있어요.",
+      "뒤쪽 불빛은 모서리를 따라 아래로 꺾여요."
+    ],
+    "appearance": {
+      "label": "디 올 뉴 셀토스 SP3 · 2026 2세대 풀체인지",
+      "change": "fullchange"
+    },
+    "sourceUrl": "https://www.kia.com/kr/vehicles/seltos/features",
+    "tile": "#e5e9ef",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "kia-niro",
+    "name": "니로",
+    "englishName": "Niro",
+    "brand": "기아",
+    "body": "suv",
+    "aliases": [
+      "니로 하이브리드",
+      "더 뉴 니로",
+      "SG2"
+    ],
+    "cardCue": "뒤에 꺾인 빨간 불빛을 찾아봐요.",
+    "summary": "기름과 전기를 함께 쓰는 작은 SUV예요.",
+    "cues": [
+      "앞쪽 불빛이 차 몸 양끝에 세로로 서 있어요.",
+      "뒤쪽 불빛은 가운데가 꺾인 선처럼 생겼어요."
+    ],
+    "appearance": {
+      "label": "더 뉴 니로 HEV SG2 · 2026 부분변경",
+      "change": "facelift"
+    },
+    "sourceUrl": "https://worldwide.kia.com/ko/newsroom-korea/view/?id=1493",
+    "tile": "#e9eadf",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "kia-ev6",
+    "name": "EV6",
+    "englishName": "EV6",
+    "brand": "기아",
+    "body": "suv",
+    "aliases": [
+      "이브이식스",
+      "이브이6",
+      "더 뉴 EV6"
+    ],
+    "cardCue": "뒤쪽 불빛이 양끝에서 아래로 내려와요.",
+    "summary": "지붕이 뒤로 낮아지는 전기 SUV예요.",
+    "cues": [
+      "앞쪽 양끝에서 꺾인 불빛을 찾아봐요.",
+      "뒤쪽 불빛은 긴 활처럼 휘어 있어요."
+    ],
+    "appearance": {
+      "label": "더 뉴 EV6 · 2024 부분변경",
+      "change": "facelift"
+    },
+    "sourceUrl": "https://www.kia.com/kr/vehicles/ev6/features",
+    "tile": "#e5e8ed",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "kia-ev9",
+    "name": "EV9",
+    "englishName": "EV9",
+    "brand": "기아",
+    "body": "suv",
+    "aliases": [
+      "이브이나인",
+      "이브이9"
+    ],
+    "cardCue": "네모난 지붕 옆에 긴 불빛이 있어요.",
+    "summary": "지붕이 길고 뒷문이 넓은 전기 SUV예요.",
+    "cues": [
+      "앞쪽 양끝에서 세로로 선 불빛을 찾아봐요.",
+      "뒤쪽 불빛은 양 끝에서 위로 뻗어요."
+    ],
+    "appearance": {
+      "label": "EV9 · 2023 첫 양산 외형",
+      "change": "initial"
+    },
+    "sourceUrl": "https://www.kia.com/kr/vehicles/ev9/features",
+    "tile": "#e3ebef",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "hyundai-ioniq9",
+    "name": "아이오닉 9",
+    "englishName": "IONIQ 9",
+    "brand": "현대",
+    "body": "suv",
+    "aliases": [
+      "아이오닉9",
+      "아이오닉나인"
+    ],
+    "cardCue": "앞등에 작은 네모가 줄지어 있어요.",
+    "summary": "여러 줄의 좌석이 들어가는 큰 전기 SUV예요.",
+    "cues": [
+      "앞등에 작은 네모가 가로로 이어져요.",
+      "뒤쪽에서 세로로 쌓인 작은 네모들을 찾아봐요."
+    ],
+    "appearance": {
+      "label": "아이오닉 9 ME1 · 2025 첫 양산 외형",
+      "change": "initial"
+    },
+    "sourceUrl": "https://www.hyundai.com/kr/ko/brand/brandstory/campaigns/ioniq9-design",
+    "tile": "#e8e7dc",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "hyundai-casper-electric",
+    "name": "캐스퍼 일렉트릭",
+    "englishName": "CASPER Electric",
+    "brand": "현대",
+    "body": "suv",
+    "aliases": [
+      "캐스퍼 전기차",
+      "인스터",
+      "INSTER"
+    ],
+    "cardCue": "크고 동그란 앞등을 찾아봐요.",
+    "summary": "동그란 앞등과 네모난 몸을 가진 작은 전기 SUV예요.",
+    "cues": [
+      "동그란 앞등 위로 작은 네모등이 늘어서 있어요.",
+      "뒤쪽에는 작은 네모가 모인 가로 불빛이 있어요."
+    ],
+    "appearance": {
+      "label": "캐스퍼 일렉트릭 · 2024 첫 양산 외형",
+      "change": "initial"
+    },
+    "sourceUrl": "https://www.hyundai.com/kr/ko/brand/brandstory/heritage/2024-casper-ev",
+    "tile": "#eaeada",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "genesis-g90",
+    "name": "G90",
+    "englishName": "G90",
+    "brand": "제네시스",
+    "body": "sedan",
+    "aliases": [
+      "지구공",
+      "지90",
+      "지나인티"
+    ],
+    "cardCue": "앞뒤 양끝에 나란한 두 줄을 찾아봐요.",
+    "summary": "앞에서 뒤까지 길게 뻗은 큰 세단이에요.",
+    "cues": [
+      "앞쪽에 방패처럼 생긴 커다란 그릴이 있어요.",
+      "앞등과 뒤등에서 두 줄 불빛을 찾아봐요."
+    ],
+    "appearance": {
+      "label": "제네시스 G90 RS4 · 2021 풀체인지 공개 외형",
+      "change": "fullchange"
+    },
+    "sourceUrl": "https://www.genesis.com/kr/ko/models/g90",
+    "tile": "#e8e5e2",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "honda-accord",
+    "name": "어코드",
+    "englishName": "Accord",
+    "brand": "혼다",
+    "body": "sedan",
+    "aliases": [
+      "혼다 어코드",
+      "어코드 세단"
+    ],
+    "cardCue": "가늘고 길게 뻗은 뒤쪽 불빛을 찾아봐요.",
+    "summary": "앞뒤가 낮고 옆모습이 길쭉한 세단이에요.",
+    "cues": [
+      "가느다란 앞등 사이에 어두운 그릴이 있어요.",
+      "뒤쪽에서는 불빛이 가로로 길게 뻗어 있어요."
+    ],
+    "appearance": {
+      "label": "혼다 어코드 세단 · 11세대 미국형 예시",
+      "change": "fullchange"
+    },
+    "sourceUrl": "https://automobiles.honda.com/accord-sedan",
+    "tile": "#e6eaf1",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "audi-a6",
+    "name": "A6",
+    "englishName": "A6 Sedan",
+    "brand": "아우디",
+    "body": "sedan",
+    "aliases": [
+      "에이식스",
+      "에이6",
+      "C9"
+    ],
+    "cardCue": "앞쪽에 넓게 벌어진 그릴을 찾아봐요.",
+    "summary": "지붕에서 짐칸까지 매끈하게 내려오는 세단이에요.",
+    "cues": [
+      "낮고 길쭉한 앞등이 큰 그릴 양쪽에 있어요.",
+      "뒤쪽은 양끝의 붉은 불빛이 가는 선으로 이어져요."
+    ],
+    "appearance": {
+      "label": "아우디 A6 세단 C9 · 2025 풀체인지",
+      "change": "fullchange"
+    },
+    "sourceUrl": "https://www.audi.com/en/media-releases/business-class-at-its-most-elegant-the-new-a6-sedan-16602",
+    "tile": "#e8e9ee",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "bmw-x3",
+    "name": "X3",
+    "englishName": "X3",
+    "brand": "BMW",
+    "body": "suv",
+    "aliases": [
+      "비엠더블유",
+      "엑스쓰리",
+      "엑스3",
+      "G45"
+    ],
+    "cardCue": "앞에 나란히 붙은 두 그릴을 찾아봐요.",
+    "summary": "앞부분이 높고 지붕이 뒤로 완만하게 내려가는 SUV예요.",
+    "cues": [
+      "앞에 큰 그릴 두 개가 붙어 있어요.",
+      "뒤쪽의 꺾인 빨간 불빛을 찾아봐요."
+    ],
+    "appearance": {
+      "label": "BMW X3 G45 · 2024 4세대 풀체인지",
+      "change": "fullchange"
+    },
+    "sourceUrl": "https://www.press.bmwgroup.com/global/article/detail/T0442377EN/the-new-bmw-x3",
+    "tile": "#e1e9df",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "volkswagen-tiguan",
+    "name": "티구안",
+    "englishName": "Tiguan",
+    "brand": "폭스바겐",
+    "body": "suv",
+    "aliases": [
+      "티관",
+      "티구안 3세대"
+    ],
+    "cardCue": "옆에서 둥글게 솟은 앞부분을 찾아봐요.",
+    "summary": "앞뒤 모서리가 둥근 SUV예요.",
+    "cues": [
+      "가느다란 앞등 아래에 넓게 벌어진 공간이 보여요.",
+      "뒤쪽에 가로로 길게 이어진 띠가 있어요."
+    ],
+    "appearance": {
+      "label": "폭스바겐 티구안 3세대 · 2023 공개 유럽형",
+      "change": "fullchange"
+    },
+    "sourceUrl": "https://www.volkswagen-newsroom.com/en/press-releases/new-tiguan-generation-volkswagens-bestseller-celebrates-world-premiere-in-front-of-10000-employees-17655",
+    "tile": "#e8e5e2",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "nissan-qashqai",
+    "name": "캐시카이",
+    "englishName": "Qashqai",
+    "brand": "닛산",
+    "body": "suv",
+    "aliases": [
+      "카시카이",
+      "콰시콰이",
+      "J12"
+    ],
+    "cardCue": "앞쪽 그릴에서 작은 조각을 찾아봐요.",
+    "summary": "큰 그릴과 낮아지는 지붕이 눈에 띄는 SUV예요.",
+    "cues": [
+      "앞쪽 그릴에는 작은 조각들이 모여 있어요.",
+      "앞쪽 양끝에서 위아래로 나뉜 불빛을 찾아봐요."
+    ],
+    "appearance": {
+      "label": "닛산 캐시카이 J12 · 2024 부분변경",
+      "change": "facelift"
+    },
+    "sourceUrl": "https://europe.nissannews.com/en-GB/releases/nissan-qashqai-the-original-and-now-even-better?selectedTabId=releases",
+    "tile": "#e3e9ed",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "renault-arkana",
+    "name": "아르카나",
+    "englishName": "Arkana",
+    "brand": "르노",
+    "body": "suv",
+    "aliases": [
+      "알카나",
+      "XM3",
+      "르노코리아"
+    ],
+    "cardCue": "지붕이 뒤쪽으로 어떻게 내려가는지 살펴봐요.",
+    "summary": "SUV처럼 높으면서 지붕이 뒤로 낮아지는 차예요.",
+    "cues": [
+      "앞쪽 불빛은 양쪽 끝에서 둥글게 꺾여요.",
+      "뒤쪽 불빛은 가운데 로고 가까이까지 뻗어요."
+    ],
+    "appearance": {
+      "label": "르노 아르카나 CMF-B · 2023 부분변경 유럽형 예시",
+      "change": "facelift"
+    },
+    "sourceUrl": "https://media.renault.com/the-new-renault-arkana-more-nouvelle-vague-than-ever/?lang=eng",
+    "tile": "#ece4df",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "audi-q3",
+    "name": "Q3",
+    "englishName": "Q3 SUV",
+    "brand": "아우디",
+    "body": "suv",
+    "aliases": [
+      "큐쓰리",
+      "큐3"
+    ],
+    "cardCue": "앞쪽에서 위아래로 나뉜 등 자리를 찾아봐요.",
+    "summary": "네모난 창이 있고 앞쪽에 큰 그릴이 있는 SUV예요.",
+    "cues": [
+      "가느다란 위쪽 불빛 아래에 또 다른 등이 있어요.",
+      "뒤쪽 불빛은 양옆에서 아래로 꺾여요."
+    ],
+    "appearance": {
+      "label": "아우디 Q3 SUV FJ · 2025 3세대 풀체인지",
+      "change": "fullchange"
+    },
+    "sourceUrl": "https://www.audi.com/en/media-releases/versatile-sporty-and-digitally-connected-the-new-audi-q3-16771",
+    "tile": "#e2e8eb",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "toyota-corolla-cross",
+    "name": "코롤라 크로스",
+    "englishName": "Corolla Cross",
+    "brand": "토요타",
+    "body": "suv",
+    "aliases": [
+      "토요타 코롤라 크로스",
+      "도요타 코롤라 크로스"
+    ],
+    "cardCue": "앞쪽의 벌집 무늬를 찾아봐요.",
+    "summary": "바퀴 둘레에 검은 테두리가 있는 SUV예요.",
+    "cues": [
+      "앞등 사이에서 작은 구멍이 모인 벌집 무늬를 찾아봐요.",
+      "뒤쪽 불빛이 양옆에서 길게 뻗어 있어요."
+    ],
+    "appearance": {
+      "label": "토요타 코롤라 크로스 · 2025 부분변경 유럽형 예시",
+      "change": "facelift"
+    },
+    "sourceUrl": "https://newsroom.toyota.eu/new-corolla-cross-brings-refined-suv-style-and-distinctive-gr-sport-grade/",
+    "tile": "#e4ebe6",
+    "checkedAt": "2026-12-09"
   }
 ];
